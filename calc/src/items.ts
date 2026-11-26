@@ -18,7 +18,7 @@ export function getItemBoostType(item: string | undefined) {
     return 'Dark';
   case 'Earth Plate':
   case 'Soft Sand':
-    return 'Ground';
+    return 'Earth';
   case 'Fist Plate':
   case 'Black Belt':
     return 'Fighting';
@@ -33,7 +33,7 @@ export function getItemBoostType(item: string | undefined) {
     return 'Bug';
   case 'Iron Plate':
   case 'Metal Coat':
-    return 'Steel';
+    return 'Metal';
   case 'Meadow Plate':
   case 'Rose Incense':
   case 'Miracle Seed':
@@ -47,7 +47,7 @@ export function getItemBoostType(item: string | undefined) {
     return 'Fairy';
   case 'Sky Plate':
   case 'Sharp Beak':
-    return 'Flying';
+    return 'Air';
   case 'Splash Plate':
   case 'Sea Incense':
   case 'Wave Incense':
@@ -57,9 +57,9 @@ export function getItemBoostType(item: string | undefined) {
   case 'Spell Tag':
     return 'Ghost';
   case 'Stone Plate':
-  case 'Rock Incense':
+  case 'Gem Incense':
   case 'Hard Stone':
-    return 'Rock';
+    return 'Gem';
   case 'Toxic Plate':
   case 'Poison Barb':
     return 'Poison';
@@ -94,15 +94,15 @@ export function getBerryResistType(berry: string | undefined) {
   case 'Kebia Berry':
     return 'Poison';
   case 'Shuca Berry':
-    return 'Ground';
+    return 'Earth';
   case 'Coba Berry':
-    return 'Flying';
+    return 'Air';
   case 'Payapa Berry':
     return 'Psychic';
   case 'Tanga Berry':
     return 'Bug';
   case 'Charti Berry':
-    return 'Rock';
+    return 'Gem';
   case 'Kasib Berry':
     return 'Ghost';
   case 'Haban Berry':
@@ -110,7 +110,7 @@ export function getBerryResistType(berry: string | undefined) {
   case 'Colbur Berry':
     return 'Dark';
   case 'Babiri Berry':
-    return 'Steel';
+    return 'Metal';
   case 'Roseli Berry':
     return 'Fairy';
   default:
@@ -233,12 +233,12 @@ const FLING_70 = new Set([
 
 const FLING_60 = new Set([
   'Adamant Orb',
-  'Damp Rock',
-  'Heat Rock',
+  'Damp Gem',
+  'Heat Gem',
   'Leek',
   'Lustrous Orb',
   'Macho Brace',
-  'Rocky Helmet',
+  'Gemy Helmet',
   'Stick',
   'Utility Umbrella',
   'Terrain Extender',
@@ -252,7 +252,7 @@ const FLING_30 = new Set([
   'Charcoal',
   'Deep Sea Scale',
   'Flame Orb',
-  'King\'s Rock',
+  'King\'s Gem',
   'Life Orb',
   'Light Ball',
   'Light Clay',
@@ -322,13 +322,13 @@ const FLING_10 = new Set([
   'Red Card',
   'Ribbon Sweet',
   'Ring Target',
-  'Rock Incense',
+  'Gem Incense',
   'Rose Incense',
   'Sea Incense',
   'Shed Shell',
   'Silk Scarf',
   'Silver Powder',
-  'Smooth Rock',
+  'Smooth Gem',
   'Soft Sand',
   'Soothe Bell',
   'Star Sweet',
