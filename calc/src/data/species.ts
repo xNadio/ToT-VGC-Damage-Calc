@@ -10696,6 +10696,46 @@ const RR_PATCH: {[name: string]: DeepPartial<SpeciesData>} = {
     abilities: {0: 'Lightning Rod'},
     baseSpecies: 'Zebstrika',
   },
+  Rabush: {
+    types: ['Grass'],
+    bs: {hp: 50, at: 40, df: 45, sa: 60, sd: 75, sp: 70},
+    weightkg: 79.5,
+    abilities: {0: 'Overgrow'},
+    nfe: true,
+  },
+  Lunare: {
+    types: ['Grass'],
+    bs: {hp: 70, at: 50, df: 55, sa: 85, sd: 55, sp: 95},
+    weightkg: 79.5,
+    abilities: {0: 'Overgrow'},
+    nfe: true,
+  },
+  Guardemis: {
+    types: ['Grass', 'Cosmic'],
+    bs: {hp: 76, at: 93, df: 60, sa: 109, sd: 74, sp: 118},
+    weightkg: 90,
+    abilities: {0: 'Overgrow'},
+  },
+  Charcile: {
+    types: ['Fire'],
+    bs: {hp: 55, at: 65, df: 40, sa: 45, sd: 40, sp: 65},
+    weightkg: 79.5,
+    abilities: {0: 'Blaze'},
+    nfe: true,
+  },
+  Serprince: {
+    types: ['Fire'],
+    bs: {hp: 70, at: 95, df: 55, sa: 50, sd: 65, sp: 75},
+    weightkg: 79.5,
+    abilities: {0: 'Blaze'},
+    nfe: true,
+  },
+  Ignidall: {
+    types: ['Fire', 'Air'],
+    bs: {hp: 100, at: 120, df: 75, sa: 69, sd: 75, sp: 91},
+    weightkg: 79.5,
+    abilities: {0: 'Blaze'},
+  },
 };
 
 const SV: {[name: string]: SpeciesData} = extend(true, {}, SS, SV_PATCH, PLA_PATCH, RR_PATCH);
