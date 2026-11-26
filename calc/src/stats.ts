@@ -17,7 +17,7 @@ export const STATS: Array<Array<StatID | 'spc'> | StatID[]> =
 type HPTypeName = Exclude<TypeName, 'Normal' | 'Fairy' | 'Stellar' | '???'>;
 
 const HP_TYPES = [
-  'Fighting', 'Flying', 'Poison', 'Ground', 'Rock', 'Bug', 'Ghost', 'Steel',
+  'Fighting', 'Air', 'Poison', 'Earth', 'Gem', 'Bug', 'Ghost', 'Metal',
   'Fire', 'Water', 'Grass', 'Electric', 'Psychic', 'Ice', 'Dragon', 'Dark',
 ];
 
@@ -28,15 +28,15 @@ const HP: {[type in HPTypeName]: {ivs: Partial<StatsTable>; dvs: Partial<StatsTa
   Electric: {ivs: {spa: 30}, dvs: {atk: 14}},
   Fighting: {ivs: {def: 30, spa: 30, spd: 30, spe: 30}, dvs: {atk: 12, def: 12}},
   Fire: {ivs: {atk: 30, spa: 30, spe: 30}, dvs: {atk: 14, def: 12}},
-  Flying: {ivs: {hp: 30, atk: 30, def: 30, spa: 30, spd: 30}, dvs: {atk: 12, def: 13}},
+  Air: {ivs: {hp: 30, atk: 30, def: 30, spa: 30, spd: 30}, dvs: {atk: 12, def: 13}},
   Ghost: {ivs: {def: 30, spd: 30}, dvs: {atk: 13, def: 14}},
   Grass: {ivs: {atk: 30, spa: 30}, dvs: {atk: 14, def: 14}},
-  Ground: {ivs: {spa: 30, spd: 30}, dvs: {atk: 12}},
+  Earth: {ivs: {spa: 30, spd: 30}, dvs: {atk: 12}},
   Ice: {ivs: {atk: 30, def: 30}, dvs: {def: 13}},
   Poison: {ivs: {def: 30, spa: 30, spd: 30}, dvs: {atk: 12, def: 14}},
   Psychic: {ivs: {atk: 30, spe: 30}, dvs: {def: 12}},
-  Rock: {ivs: {def: 30, spd: 30, spe: 30}, dvs: {atk: 13, def: 12}},
-  Steel: {ivs: {spd: 30}, dvs: {atk: 13}},
+  Gem: {ivs: {def: 30, spd: 30, spe: 30}, dvs: {atk: 13, def: 12}},
+  Metal: {ivs: {spd: 30}, dvs: {atk: 13}},
   Water: {ivs: {atk: 30, def: 30, spa: 30}, dvs: {atk: 14, def: 13}},
 };
 
